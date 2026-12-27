@@ -1,6 +1,6 @@
 // Permette di giocare offline. Se cambi icone o three.min.js, aumenta il numero di versione.
-const CACHE='faro-v1';
-const FILES=['./','index.html','three.min.js','manifest.webmanifest','icone/icona-192.png','icone/icona-512.png','icone/icona-maskable-512.png','icone/apple-touch-icon.png','icone/favicon-32.png'];
+const CACHE='faro-v2';
+const FILES=['./','index.html','three.min.js','manifest.webmanifest','icona-192.png','icona-512.png','icona-maskable-512.png','apple-touch-icon.png','favicon-32.png'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));
