@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Il guardiano del faro",
+  "short_name": "Il faro",
+  "description": "Gioco horror 3D: tieni accesa la lampada fino alle 06:00 mentre il tuo sosia rifà i tuoi passi.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#05090d",
+  "theme_color": "#05090d",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icone/icona-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone/icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icone/icona-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
